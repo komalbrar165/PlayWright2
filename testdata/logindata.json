@@ -1,0 +1,11 @@
+{
+    "validuser": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+
+    "invaliduser": {
+        "username": "invaliduser",
+        "password": "invalidpassword"
+    }
+}
