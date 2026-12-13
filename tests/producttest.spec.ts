@@ -16,7 +16,7 @@ test.describe('Product Page Tests', () => {
         await expect(page).toHaveURL('https://www.saucedemo.com/inventory-item.html?id=4');
     });
 
-    test('should display 6 products on product page', async ({ page }) => {
+    test('@Regression should display 6 products on product page', async ({ page }) => {
         await page.goto('https://www.saucedemo.com/');
         const homepage = new Homepage(page);
         await homepage.login('standard_user', 'secret_sauce');

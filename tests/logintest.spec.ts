@@ -13,7 +13,7 @@ test.describe('Login Tests', () => {
 
     });
 
-    test('should show error message with invalid credentials', async ({ page }) => {
+    test('@Regression should show error message with invalid credentials', async ({ page }) => {
 
         await page.goto('https://www.saucedemo.com/');
         const homepage = new Homepage(page);
