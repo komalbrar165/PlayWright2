@@ -6,7 +6,7 @@ import { test } from '../fixtures/loginfixture';
 
 
 test.describe('Login Tests', () => {
-    test('should login successfully with valid credentials', async ({ loggedinpage }) => {
+    test('@Smoke should login successfully with valid credentials', async ({ loggedinpage }) => {
         
         await ScreenshotUtil.capturescreenshot(loggedinpage, 'valid_credentials_login');
         await expect(loggedinpage).toHaveURL('https://www.saucedemo.com/inventory.html');

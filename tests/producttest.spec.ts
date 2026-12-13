@@ -6,7 +6,7 @@ import { ScreenshotUtil } from '../utils/screenshot';
 
 test.describe('Product Page Tests', () => {
 
-    test('should navigate to product page when product title is clicked', async ({ page }) => {
+    test('@Smoke should navigate to product page when product title is clicked', async ({ page }) => {
         
         await page.goto('https://www.saucedemo.com/');
         const homepage = new Homepage(page);
