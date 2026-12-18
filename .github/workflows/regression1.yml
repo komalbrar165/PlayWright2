@@ -1,6 +1,8 @@
 name: Playwright Regression Tests
 on:
-  workflow_dispatch 
+  workflow_dispatch:
+  schedule:
+      - cron: '30 2 * * *' 
 jobs:
   test:
     timeout-minutes: 60
